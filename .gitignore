@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# DueDilly - Project-specific exclusions
+# ==========================================
+
+# Raw financial documents
+data/raw/
+
+# Extracted and processed financial data
+data/processed/
+
+# Generated due diligence reports
+outputs/
+
+# Local database backups
+*.dump
+*.sql.bak
+
+# Environment variables
+.env.*
+!.env.example

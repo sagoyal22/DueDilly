@@ -1,0 +1,2 @@
+DueDilly PostgreSQL migrations. See docs/database_setup.md for the CLI workflow.
+See docs/database_migrations.md for the initial revision chain and offline verification.
